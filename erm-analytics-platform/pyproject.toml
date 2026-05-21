@@ -1,0 +1,58 @@
+[project]
+name = "erm-analytics-platform"
+version = "0.1.0"
+description = "Production ERM analytics pipeline for a dual-registered broker-dealer/investment adviser"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "pyarrow>=14.0",
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+    "tenacity>=8.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.1",
+    "ruff>=0.4",
+]
+notebooks = [
+    "jupyter>=1.0",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "ipykernel>=6.0",
+]
+
+[project.scripts]
+erm-pipeline = "pipeline.run:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pipeline", "models", "metrics", "quality"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = [
+    "B008",   # function calls in default argument — acceptable for dataclass defaults
+    "SIM108", # ternary operators — readability preference
+    "E402",   # module-level import not at top — necessary for sys.path manipulation in standalone scripts
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "E712"]  # assert statements and boolean comparisons allowed in tests
+"data/synthetic/*" = ["E402"]  # sys.path manipulation required for standalone generator scripts
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short -q"
+log_cli = true
+log_cli_level = "WARNING"

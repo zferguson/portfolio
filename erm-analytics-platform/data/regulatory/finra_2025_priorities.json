@@ -1,0 +1,118 @@
+{
+  "source": "FINRA 2025 Report on FINRA's Examination and Risk Monitoring Program (Synthetic representation for educational purposes)",
+  "effective_year": 2025,
+  "themes": [
+    {
+      "theme_id": "FINRA-2025-01",
+      "theme_name": "Regulation Best Interest and Form CRS",
+      "description": "FINRA continues to prioritize compliance with Regulation Best Interest (Reg BI), focusing on whether broker-dealers are meeting their best interest obligation when making recommendations to retail customers. Examiners will evaluate whether firms have established and enforced written policies and procedures reasonably designed to achieve compliance, including conflict of interest identification and mitigation. Form CRS accuracy and delivery obligations remain under scrutiny, with particular attention to whether disclosures are clear, accurate, and not misleading.",
+      "key_focus_areas": [
+        "Reg BI compliance program design and implementation",
+        "Best interest obligation in product and strategy recommendations",
+        "Conflict of interest identification, mitigation, and disclosure",
+        "Form CRS accuracy, content, and timely delivery",
+        "Care obligation documentation and reasonable basis determinations",
+        "Customer-specific suitability and tailored disclosure practices"
+      ],
+      "applicable_firm_types": ["broker-dealer", "dual-registrant"]
+    },
+    {
+      "theme_id": "FINRA-2025-02",
+      "theme_name": "Complex Products and Options",
+      "description": "Firms recommending complex products — including leveraged and inverse ETFs, structured products, variable annuities, and alternative investments — face heightened examination scrutiny regarding customer suitability and the adequacy of pre-sale disclosures. FINRA will assess whether registered representatives understand the features, risks, and costs of complex products and communicate them effectively to retail customers. Options supervision, including approval processes, concentration monitoring, and ongoing account surveillance, will also be a central focus area.",
+      "key_focus_areas": [
+        "Suitability and Reg BI compliance for complex and structured products",
+        "Customer communication and disclosure for leveraged and inverse ETFs",
+        "Concentration risk monitoring and escalation procedures",
+        "Options account approval, supervision, and surveillance",
+        "Alternative investment due diligence and ongoing monitoring",
+        "Training and competency requirements for registered representatives"
+      ],
+      "applicable_firm_types": ["broker-dealer", "dual-registrant"]
+    },
+    {
+      "theme_id": "FINRA-2025-03",
+      "theme_name": "Market Integrity",
+      "description": "FINRA's market integrity priorities focus on ensuring that broker-dealers fulfill their obligations to provide customers with best execution and handle orders in a manner consistent with applicable rules and customer interests. Examiners will review trading surveillance programs for the detection and escalation of potentially manipulative practices, including wash sales, layering, spoofing, and front-running. Firms are expected to maintain robust order handling supervisory controls and demonstrate that order routing decisions are not unduly influenced by payment for order flow or other financial arrangements.",
+      "key_focus_areas": [
+        "Best execution policies, procedures, and order routing analysis",
+        "Order handling and execution quality reporting obligations",
+        "Trading surveillance for wash sales, layering, and spoofing",
+        "Front-running and information barrier controls",
+        "Payment for order flow disclosure and conflict management",
+        "Market manipulation detection and regulatory reporting"
+      ],
+      "applicable_firm_types": ["broker-dealer"]
+    },
+    {
+      "theme_id": "FINRA-2025-04",
+      "theme_name": "Financial Crimes / AML",
+      "description": "Anti-money laundering remains a top examination priority, with FINRA reviewing whether firms maintain reasonably designed BSA/AML compliance programs that include risk-based customer due diligence, enhanced due diligence for high-risk accounts, and timely suspicious activity reporting. Beneficial ownership verification for legal entity customers, consistent with FinCEN's Customer Due Diligence Rule, continues to be an area of focus, as are sanctions screening programs under OFAC requirements. FINRA will also examine firms' controls for detecting and escalating red flags associated with financial crimes, including elder financial exploitation.",
+      "key_focus_areas": [
+        "BSA/AML program design, risk assessment, and independent testing",
+        "Suspicious activity monitoring, investigation, and SAR filing",
+        "Customer due diligence and enhanced due diligence for high-risk accounts",
+        "Beneficial ownership verification for legal entity customers",
+        "OFAC sanctions screening and blocked account procedures",
+        "Elder financial exploitation detection and escalation controls"
+      ],
+      "applicable_firm_types": ["broker-dealer", "dual-registrant", "investment-adviser"]
+    },
+    {
+      "theme_id": "FINRA-2025-05",
+      "theme_name": "Cybersecurity and Operational Resilience",
+      "description": "FINRA continues to examine firms' cybersecurity programs with a focus on governance, access controls, data protection, and the ability to detect, respond to, and recover from cyber incidents. Firms are expected to conduct regular risk assessments and penetration testing, maintain adequate patch management programs, and implement multi-factor authentication for systems handling sensitive customer data. Third-party and vendor risk management programs are under increased scrutiny, including contractual security requirements and ongoing oversight of critical service providers, as well as business continuity and disaster recovery planning.",
+      "key_focus_areas": [
+        "Cybersecurity risk governance, program oversight, and board reporting",
+        "Access controls, privileged access management, and multi-factor authentication",
+        "Data protection, encryption, and customer information safeguards (Reg S-P)",
+        "Cyber incident detection, response planning, and notification obligations",
+        "Third-party and vendor cybersecurity risk management",
+        "Business continuity planning, disaster recovery, and operational resilience testing"
+      ],
+      "applicable_firm_types": ["broker-dealer", "dual-registrant", "investment-adviser"]
+    },
+    {
+      "theme_id": "FINRA-2025-06",
+      "theme_name": "Crypto Assets",
+      "description": "As crypto asset activity at FINRA-member firms continues to grow, examiners will assess whether firms maintain adequate supervisory frameworks for crypto asset-related communications, recommendations, and custody arrangements. FINRA will examine whether firms have conducted appropriate due diligence on crypto asset products and whether customer communications regarding crypto assets are fair, balanced, and not misleading. Compliance with applicable FINRA rules, SEC guidance, and state regulations — including those related to custody, recordkeeping, and customer protection — will be evaluated.",
+      "key_focus_areas": [
+        "Crypto asset supervisory system design and written supervisory procedures",
+        "Customer communication and disclosure for crypto asset products",
+        "Custody arrangements and customer asset protection for digital assets",
+        "Due diligence on crypto asset products and platforms",
+        "Compliance with applicable rules and regulatory guidance for crypto activities",
+        "AML and sanctions compliance in crypto asset transactions"
+      ],
+      "applicable_firm_types": ["broker-dealer", "dual-registrant"]
+    },
+    {
+      "theme_id": "FINRA-2025-07",
+      "theme_name": "Retail Communications and Social Media",
+      "description": "FINRA is focused on whether firms maintain adequate supervisory controls over retail communications disseminated through digital and social media channels, including content created or distributed by associated persons and third-party influencers. Examiners will assess whether firms have established policies for reviewing and approving social media posts, including use of generative AI in content creation, and whether required disclosures are clearly presented to retail audiences. Record retention obligations for electronic communications — including text messages, social media direct messages, and messaging platform communications — remain a significant area of examination focus.",
+      "key_focus_areas": [
+        "Social media supervision policies and pre-approval or spot-check procedures",
+        "Influencer and third-party marketer oversight and disclosure obligations",
+        "Generative AI use in retail communications and required disclosures",
+        "Record retention for electronic communications including text and messaging apps",
+        "Testimonials, endorsements, and performance advertising compliance",
+        "Fair and balanced presentation of investment information in digital content"
+      ],
+      "applicable_firm_types": ["broker-dealer", "dual-registrant"]
+    },
+    {
+      "theme_id": "FINRA-2025-08",
+      "theme_name": "Supervision and Risk Management",
+      "description": "Effective supervisory systems remain foundational to FINRA's examination program, and examiners will evaluate whether firms have designed and implemented supervisory frameworks commensurate with the nature, size, and complexity of their business activities. Written supervisory procedures (WSPs) will be assessed for adequacy, specificity, and alignment with actual supervisory practices, including for branch office and remote supervision. FINRA will also examine firms' risk management frameworks, escalation procedures, and whether senior management and boards receive timely, accurate risk reporting to support informed decision-making.",
+      "key_focus_areas": [
+        "Supervisory system design and adequacy relative to business model complexity",
+        "Written supervisory procedures (WSP) specificity, currency, and implementation",
+        "Branch office and remote/hybrid work supervision controls",
+        "Escalation procedures and reporting to senior management and boards",
+        "Risk management framework design and independent risk function oversight",
+        "Supervision of outside business activities and private securities transactions"
+      ],
+      "applicable_firm_types": ["broker-dealer", "dual-registrant", "investment-adviser"]
+    }
+  ]
+}

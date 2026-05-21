@@ -1,0 +1,49 @@
+name: Data Quality
+
+on:
+  workflow_dispatch:
+    inputs:
+      grc_mode:
+        description: "GRC data mode (mock or live)"
+        required: false
+        default: "mock"
+
+defaults:
+  run:
+    working-directory: erm-analytics-platform
+
+jobs:
+  data-quality:
+    name: Data Quality Report
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -e ".[dev]"
+      - name: Generate synthetic data
+        if: ${{ github.event.inputs.grc_mode == 'mock' }}
+        run: make generate-data
+      - name: Run DQ checks
+        env:
+          GRC_MODE: ${{ github.event.inputs.grc_mode }}
+        run: |
+          mkdir -p output
+          python -m quality.calibration_audit
+          python -m quality.completeness_report
+      - name: Run pipeline DQ suite
+        env:
+          GRC_MODE: ${{ github.event.inputs.grc_mode }}
+        run: python pipeline/run.py --mode ${{ github.event.inputs.grc_mode }} --dq-only
+      - name: Upload DQ artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dq-reports-${{ github.run_id }}
+          path: |
+            erm-analytics-platform/output/calibration_report.md
+            erm-analytics-platform/output/completeness_report.md
+            erm-analytics-platform/output/dq_report.md
+          retention-days: 30
